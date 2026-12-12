@@ -1,0 +1,25 @@
+GitHub Actions Validation
+=========================
+
+Repository: athstavrinopoulos/ci-cd-final-project
+Workflow: CI workflow
+Run: Add GitHub Actions and Tekton CI tasks #2
+Run ID: 48971587954
+Branch: main
+Commit: 7655f73
+Status: Success
+Duration: 21 seconds
+
+Validation steps:
+- Checkout: Passed
+- Install dependencies: Passed
+- Lint with flake8: Passed
+- Run unit tests with nose: Passed
+- Post Checkout: Passed
+- Stop containers: Passed
+- Complete job: Passed
+
+GitHub Actions run:
+https://github.com/athstavrinopoulos/ci-cd-final-project/actions/runs/48971587954
+
+Note: Verification was performed through the GitHub Actions website.
