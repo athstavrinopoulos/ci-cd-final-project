@@ -1,0 +1,21 @@
+apiVersion: tekton.dev/v1beta1
+kind: PipelineRun
+metadata:
+  generateName: cd-pipeline-run-
+spec:
+  pipelineRef:
+    name: cd-pipeline
+  serviceAccountName: pipeline
+  params:
+    - name: repo-url
+      value: https://github.com/athstavrinopoulos/ci-cd-final-project.git
+    - name: branch
+      value: main
+    - name: build-image
+      value: image-registry.openshift-image-registry.svc:5000/sn-labs-stavrinopoul/tekton-lab:latest
+    - name: app-name
+      value: cicd-app
+  workspaces:
+    - name: output
+      persistentVolumeClaim:
+        claimName: oc-lab-pvc
